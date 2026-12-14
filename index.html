@@ -163,7 +163,7 @@ body.bk-lock { overflow: hidden; }
 #audio .cover-logo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 /* Audio section, black like Art */
-#audio { --paper: #0b0b0b; --ink: #f1f1f1; --pencil: #9a9a9a; --rule: #2a2a2a; background: var(--paper); color: var(--ink); padding-bottom: 72px; color-scheme: dark; }
+#audio { padding-bottom: 72px; }
 
 #audio a { color: inherit; }
 
@@ -237,17 +237,18 @@ body.bk-lock { overflow: hidden; }
 #audio .ob-head { margin: 4px 0 28px; }
 #audio .ob-head .ob-word { display: inline-block; margin: 0 0 10px; }
 #audio .ob-head .ob-word img { width: min(100%, 420px); height: auto; display: block; }
-#audio .ob-tag { margin: 0; max-width: 60ch; font-size: 17px; color: #cfcfcf; }
+#audio:not(.dark) .ob-word img { filter: brightness(0); }
+#audio .ob-tag { margin: 0; max-width: 60ch; font-size: 17px; color: var(--ink); opacity: .85; }
 #audio .ob-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 #audio .ob-photos figure { margin: 0; }
 #audio .ob-photos img { display: block; width: 100%; height: auto !important; aspect-ratio: 3 / 2; object-fit: cover; }
 #audio .ob-photos figcaption { font-size: 13px; color: var(--pencil); padding-top: 8px; }
 #audio .ob-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 40px; }
-#audio .ob-card { display: flex; flex-direction: column; gap: 8px; padding: 16px 16px 18px; border: 1px solid #2c2c2c; text-decoration: none; color: inherit; transition: border-color 0.2s, background 0.2s; }
-#audio .ob-card:hover { border-color: #d6281e; background: #141414; }
+#audio .ob-card { display: flex; flex-direction: column; gap: 8px; padding: 16px 16px 18px; border: 1px solid var(--rule); text-decoration: none; color: inherit; transition: border-color 0.2s, background 0.2s; }
+#audio .ob-card:hover { border-color: #d6281e; background: rgba(127,127,127,.08); }
 #audio .ob-card-meta { font-size: 12px; color: var(--pencil); text-transform: uppercase; letter-spacing: 0.06em; }
 #audio .ob-card-title { font-weight: 600; font-size: 18px; line-height: 1.25; }
-#audio .ob-card-desc { font-size: 14px; color: #b8b8b8; line-height: 1.5; }
+#audio .ob-card-desc { font-size: 14px; color: var(--pencil); line-height: 1.5; }
 #audio .ob-foot { margin-top: 28px; }
 #audio .ob-foot .listen { margin-top: 0; }
 @media (max-width: 900px) { #audio .ob-cards { grid-template-columns: repeat(2, 1fr); } }
@@ -423,7 +424,7 @@ body.clip-lock { overflow: hidden; }
 .contact .big { margin: 0 0 16px; }
 .contact ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 28px; font-weight: 600; }
 
-footer { border-top: 1px solid var(--rule); padding: 20px 0 40px; font-size: 13px; color: var(--pencil); }
+footer { background: #0b0b0b; border-top: 1px solid #2a2a2a; padding: 20px 0 40px; font-size: 13px; color: #9a9a9a; }
 
 @media (max-width: 800px) {
   .grid, .poems { grid-template-columns: repeat(2, 1fr); }
@@ -464,7 +465,7 @@ footer { border-top: 1px solid var(--rule); padding: 20px 0 40px; font-size: 13p
   </div>
 
 <main>
-  <section id="about">
+  <section id="about" class="dark">
     <div class="wrap about">
       <div>
         <p>I&rsquo;m a <span class="red">journalist</span> from Oxford, Michigan, who chases any story and brings an <span class="red">artist</span>&rsquo;s sensibility to whatever I cover. I&rsquo;m not afraid of hard subjects, and I handle them with care. In my reporting, my art and my poems, I&rsquo;m drawn to contrast, the humor and the grief, the beauty and the darkness, the strange little details that let two things be true at once.</p>
@@ -476,7 +477,7 @@ footer { border-top: 1px solid var(--rule); padding: 20px 0 40px; font-size: 13p
     </div>
   </section>
 
-  <section id="writing" class="dark">
+  <section id="writing">
     <div class="wrap">
       <h2><img class="hw" src="hw-stories-v2.png" width="714" height="200" style="height:72px;width:auto" alt="Stories"></h2>
       <p class="paywall-note">Hit a paywall? Every Detroit News story has a PDF copy linked at the bottom.</p>
@@ -561,7 +562,7 @@ footer { border-top: 1px solid var(--rule); padding: 20px 0 40px; font-size: 13p
     </div>
   </section>
 
-  <section id="art">
+  <section id="art" class="dark">
     <div class="wrap">
       <h2><img class="hw" src="hw-art.png" width="403" height="200" style="height:72px;width:auto" alt="Art"></h2>
       <div class="book" id="book" tabindex="0" role="group" aria-roledescription="sketchbook" aria-label="Pages from my sketchbooks, turning on their own. Click to enlarge the current page. Includes synchronized swimmers, two white cats beside a mouth whose teeth spell Barrett Dolata, runway figures, a magazine collage of sausage makers and models on a mountain, a ferry railing over blue water, a Lisbon journal page collaged with Gulbenkian museum ephemera, full moon sketches and prints, a woman in pink and yellow, two men standing on a mountain range, and dancers under green lights">
@@ -591,7 +592,7 @@ footer { border-top: 1px solid var(--rule); padding: 20px 0 40px; font-size: 13p
     </div>
   </section>
 
-  <section id="audio" class="dark">
+  <section id="audio">
     <div class="wrap">
       <h2><img class="hw" src="hw-audio-v2.png" width="880" height="200" style="height:62px;width:auto" alt="Audio"></h2>
       <div class="ob-head">
@@ -631,7 +632,7 @@ footer { border-top: 1px solid var(--rule); padding: 20px 0 40px; font-size: 13p
     </div>
   </section>
 
-  <section id="poetry">
+  <section id="poetry" class="dark">
     <div class="wrap">
       <div>
         <h2><img class="hw" src="hw-poetry.png" width="528" height="200" style="height:72px;width:auto" alt="Poetry"></h2>
@@ -687,16 +688,6 @@ footer { border-top: 1px solid var(--rule); padding: 20px 0 40px; font-size: 13p
           <p>down in his basement,<br>We’ll show Pop our finds.<br>He’s cutting stained glass birds.<br>Oh, how we occurred.</p></template>
   </section>
 
-  <section id="contact" class="contact dark">
-    <div class="wrap">
-      <h2><img class="hw" src="hw-sayhello-v3.png" width="831" height="200" style="height:72px;width:auto" alt="Say hello!"></h2>
-      <ul>
-        <li><a href="mailto:barrettdolata@gmail.com">barrettdolata@gmail.com</a></li>
-        <li><a href="https://www.linkedin.com/in/barrett-dolata" target="_blank" rel="noopener">LinkedIn</a></li>
-      </ul>
-    </div>
-  </section>
-
   <section id="subscribe">
     <div class="wrap">
         <p class="sub"><a class="sub-head" href="prints.html">Monthly print subscription &rarr;</a></p>
@@ -714,6 +705,16 @@ footer { border-top: 1px solid var(--rule); padding: 20px 0 40px; font-size: 13p
             <p class="sub-more"><a href="prints.html">How it works &rarr;</a></p>
           </div>
         </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact dark">
+    <div class="wrap">
+      <h2><img class="hw" src="hw-sayhello-v3.png" width="831" height="200" style="height:72px;width:auto" alt="Say hello!"></h2>
+      <ul>
+        <li><a href="mailto:barrettdolata@gmail.com">barrettdolata@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/barrett-dolata" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
     </div>
   </section>
 </main>
