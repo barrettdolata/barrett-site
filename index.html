@@ -650,8 +650,8 @@ footer { background: #0b0b0b; border-top: 1px solid #2a2a2a; padding: 20px 0 40p
         <aside class="poem-more">
           <h4>Poems</h4>
           <ul>
-            <li><button type="button" class="poem-open is-current" data-poem="poem-napkin" aria-current="true">Writing on the Napkin</button></li>
-            <li><button type="button" class="poem-open" data-poem="poem-fdk">Five Dollar Kiss</button></li>
+            <li><button type="button" class="poem-open is-current" data-poem="poem-fdk" aria-current="true">Five Dollar Kiss</button></li>
+            <li><button type="button" class="poem-open" data-poem="poem-napkin">Writing on the Napkin</button></li>
             <li><button type="button" class="poem-open" data-poem="poem-last">This Is the Last Time</button></li>
             <li><button type="button" class="poem-open" data-poem="poem-pot">I&rsquo;m Craving Pot Roast</button></li>
             <li><button type="button" class="poem-open" data-poem="poem-evalyn">Evalyn</button></li>
@@ -811,7 +811,7 @@ footer { background: #0b0b0b; border-top: 1px solid #2a2a2a; padding: 20px 0 40p
     if(scroll && feat.getBoundingClientRect().top<0) feat.scrollIntoView({block:'start'});
   }
   btns.forEach(function(b){ b.addEventListener('click',function(){ render(b.dataset.poem,true); }); });
-  render('poem-napkin',false);
+  render('poem-fdk',false);
 })();
 </script>
 <script>
